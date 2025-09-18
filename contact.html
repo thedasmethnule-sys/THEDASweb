@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Thedas Methnula</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script defer src="assets/validate.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo"><a href="index.html">TM<span>.</span></a></h1>
+      <nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="ml-roadmap.html">Roadmap</a><a href="resume.html">Resume</a><a href="contact.html" class="active">Contact</a></nav>
+    </div>
+  </header>
+
+  <main class="container narrow">
+    <h2>Contact me</h2>
+    <p>Use the form below to get in touch. This demo validates on the client only (no server required). <em>No personal contact details are displayed, as per assignment privacy rules.</em></p>
+    <form id="contactForm" novalidate>
+      <label for="name">Name</label>
+      <input id="name" name="name" type="text" required minlength="2" placeholder="Your full name" />
+
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required placeholder="name@example.com" />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" required minlength="10" placeholder="How can I help?"></textarea>
+
+      <div class="form-row">
+        <label for="topic">Topic</label>
+        <select id="topic" name="topic">
+          <option value="general">General</option>
+          <option value="project">Project</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+
+      <button class="btn" type="submit">Send</button>
+      <p class="form-note">Note: On Cloudflare Pages, this is a front-end only demo.</p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="socials">
+        <a href="https://www.linkedin.com" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://github.com" aria-label="GitHub">GitHub</a>
+        <a href="https://www.instagram.com" aria-label="Instagram">Instagram</a>
+        <a href="https://www.tiktok.com" aria-label="TikTok">TikTok</a>
+      </div>
+      <p>© <span id="year"></span> Thedas Methnula · Portfolio</p>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>

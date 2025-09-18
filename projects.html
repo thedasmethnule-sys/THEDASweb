@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects — Thedas Methnula</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo"><a href="index.html">TM<span>.</span></a></h1>
+      <nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" class="active">Projects</a><a href="ml-roadmap.html">Roadmap</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a></nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Projects & Labs</h2>
+    <div class="projects-hero">
+      <img src="assets/images/hero.png" alt="Collage of networking, trading charts, and code" />
+    </div>
+
+    <div class="grid3">
+      <article class="card">
+        <h3>Portfolio Website</h3>
+        <p>Built a responsive personal website using semantic HTML and modular CSS, deployed on Cloudflare Pages.</p>
+        <ul class="meta">
+          <li>Tech: HTML, CSS</li>
+          <li>Repo / URL: <em>to be added</em></li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Networking (Packet Tracer) — Labs 3–5</h3>
+        <p>Created subnets, configured static routing between subnets, and implemented Access Control Lists (ACLs) to meet policy requirements.</p>
+        <ul class="meta">
+          <li>Tech: Cisco Packet Tracer</li>
+          <li>Focus: IP addressing, routing tables, ACLs</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Cybersecurity Fundamentals</h3>
+        <p>Explored hashing vs encryption, data states (at rest / in transit), and studied CVEs and CVSS metrics through lab work.</p>
+        <ul class="meta">
+          <li>Tech: Research & reporting</li>
+          <li>Focus: Risk assessment & secure design</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Crypto & Forex (Interest)</h3>
+        <p>Following markets and risk management basics; light experimentation only.</p>
+        <ul class="meta">
+          <li>Focus: Learning discipline & strategy</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3><a href="ml-roadmap.html" style="text-decoration:none">Machine Learning Pathway →</a></h3>
+        <p>Building foundations for ML: math, Python, and core concepts (supervised vs. unsupervised).</p>
+        <ul class="meta">
+          <li>Focus: Fundamentals first</li>
+        </ul>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="socials">
+        <a href="https://www.linkedin.com" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://github.com" aria-label="GitHub">GitHub</a>
+        <a href="https://www.instagram.com" aria-label="Instagram">Instagram</a>
+        <a href="https://www.tiktok.com" aria-label="TikTok">TikTok</a>
+      </div>
+      <p>© <span id="year"></span> Thedas Methnula · Portfolio</p>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>

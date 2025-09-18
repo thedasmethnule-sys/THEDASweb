@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thedas Methnula — Portfolio</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo"><a href="index.html">TM<span>.</span></a></h1>
+      <nav class="nav"><a href="index.html" class="active">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="ml-roadmap.html">Roadmap</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a></nav>
+    </div>
+  </header>
+
+  <main class="hero container">
+    <div class="hero-text">
+      <h2>Hi, I’m <span class="accent">Thedas Methnula</span>.</h2>
+      <p>19-year-old student from Polonnaruwa, Sri Lanka — now studying at La Trobe College, Australia. I’m working toward becoming a <strong>Machine Learning Engineer</strong>, with foundations in web development, cybersecurity, networking, maths and physics.</p>
+      <div class="cta-row">
+        <a class="btn" href="projects.html">See my work</a>
+        <a class="btn ghost" href="about.html">About me</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="assets/images/profile.jpg" alt="Portrait of Thedas Methnula" />
+    </div>
+  </main>
+
+  <section class="container grid3 featured">
+    <article class="card">
+      <h3>Web Dev</h3>
+      <p>HTML, CSS, JavaScript (basics), PHP and MySQL — building clean, responsive pages.</p>
+    </article>
+    <article class="card">
+      <h3>Cybersecurity & Networking</h3>
+      <p>Intro to Cybersecurity concepts; Packet Tracer labs (Labs 3–5): subnets, routing, ACLs.</p>
+    </article>
+    <article class="card">
+      <h3>STEM Core</h3>
+      <p>Strong maths & science background (HDs in Intro Maths, Applied Maths, Physics, Chemistry).</p>
+    </article>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="socials">
+        <a href="https://www.linkedin.com" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://github.com" aria-label="GitHub">GitHub</a>
+        <a href="https://www.instagram.com" aria-label="Instagram">Instagram</a>
+        <a href="https://www.tiktok.com" aria-label="TikTok">TikTok</a>
+      </div>
+      <p>© <span id="year"></span> Thedas Methnula · Portfolio</p>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ML Roadmap — Thedas Methnula</title>
+  <link rel="stylesheet" href="assets/style.css" />
+  <script defer src="assets/roadmap.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo"><a href="index.html">TM<span>.</span></a></h1>
+      <nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="ml-roadmap.html" class="active">Roadmap</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a></nav>
+    </div>
+  </header>
+
+  <main class="container narrow">
+    <h2>Machine Learning Roadmap</h2>
+    <p>This is a simple, practical plan to build a strong foundation for Machine Learning. It’s intentionally brief for the assignment.</p>
+
+    <section class="progress-wrap">
+      <div>Progress: <strong id="mlProgressText">0/7</strong></div>
+      <progress id="mlProgress" value="0" max="7" aria-label="ML roadmap progress"></progress>
+      <button id="resetProgress" class="btn ghost" type="button" style="margin-left:.5rem">Reset</button>
+    </section>
+
+    <details class="step" open>
+      <summary><label><input type="checkbox" class="step-check"> <strong>1) Programming &amp; Tools</strong></label></summary>
+      <ul>
+        <li>Python basics; Jupyter/Colab; Git</li>
+        <li>NumPy, pandas, matplotlib</li>
+      </ul>
+    </details>
+
+    <details class="step">
+      <summary><label><input type="checkbox" class="step-check"> <strong>2) Math Foundations</strong></label></summary>
+      <ul>
+        <li>Linear algebra (vectors, matrices)</li>
+        <li>Calculus (derivatives, gradients)</li>
+        <li>Probability &amp; statistics (distributions, mean/variance)</li>
+      </ul>
+    </details>
+
+    <details class="step">
+      <summary><label><input type="checkbox" class="step-check"> <strong>3) Core ML</strong></label></summary>
+      <ul>
+        <li>Supervised learning (regression, classification)</li>
+        <li>Model evaluation (train/val/test, metrics)</li>
+        <li>scikit-learn workflows</li>
+      </ul>
+    </details>
+
+    <details class="step">
+      <summary><label><input type="checkbox" class="step-check"> <strong>4) Deep Learning Basics</strong></label></summary>
+      <ul>
+        <li>Neural networks; activation, loss, optimizers</li>
+        <li>PyTorch or TensorFlow (pick one)</li>
+      </ul>
+    </details>
+
+    <details class="step">
+      <summary><label><input type="checkbox" class="step-check"> <strong>5) Data &amp; Projects</strong></label></summary>
+      <ul>
+        <li>Data cleaning, feature engineering</li>
+        <li>2–3 small projects (tabular, images, text)</li>
+      </ul>
+    </details>
+
+    <details class="step">
+      <summary><label><input type="checkbox" class="step-check"> <strong>6) MLOps (Lite)</strong></label></summary>
+      <ul>
+        <li>Experiment tracking; versioning</li>
+        <li>Share results; simple deployment options</li>
+      </ul>
+    </details>
+
+    <details class="step">
+      <summary><label><input type="checkbox" class="step-check"> <strong>7) Ethics &amp; Safety</strong></label></summary>
+      <ul>
+        <li>Bias, privacy, secure data handling</li>
+      </ul>
+    </details>
+
+    <p class="form-note">Note: This roadmap focuses on fundamentals first. Advanced topics can be added later.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="socials">
+        <a href="https://www.linkedin.com" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://github.com" aria-label="GitHub">GitHub</a>
+        <a href="https://www.instagram.com" aria-label="Instagram">Instagram</a>
+        <a href="https://www.tiktok.com" aria-label="TikTok">TikTok</a>
+      </div>
+      <p>© <span id="year"></span> Thedas Methnula · Portfolio</p>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>
